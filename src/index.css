@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Dark (default) ─── */
+:root {
+  --bg-base: #0B0F1A;
+  --bg-card: #131825;
+  --bg-sidebar: #0E1220;
+  --bg-hover: #1A2035;
+  --bg-elevated: #1E2540;
+  --text-primary: #ECEDF0;
+  --text-secondary: #9198A5;
+  --text-muted: #525866;
+  --border: #1E2540;
+  --border-bright: #2A3350;
+  --chart-grid: #1E2540;
+  --chart-text: #525866;
+}
+
+/* ─── Light ─── */
+:root.light {
+  --bg-base: #F8FAFC;
+  --bg-card: #FFFFFF;
+  --bg-sidebar: #F1F5F9;
+  --bg-hover: #E2E8F0;
+  --bg-elevated: #E2E8F0;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --border: #E2E8F0;
+  --border-bright: #CBD5E1;
+  --chart-grid: #E2E8F0;
+  --chart-text: #94A3B8;
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    @apply bg-bg-base text-text-primary font-body;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-heading;
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border-bright rounded-full;
+    transition: background 0.2s;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-text-muted;
+  }
+
+  ::selection {
+    background: rgba(16, 185, 129, 0.25);
+    color: #10B981;
+  }
+}
+
+@layer components {
+  /* ─── Cards ─── */
+  .card {
+    @apply bg-bg-card border border-border rounded-xl shadow-card;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+
+  .card-interactive {
+    @apply card;
+  }
+
+  .card-interactive:hover {
+    @apply shadow-card-hover border-border-bright;
+  }
+
+  /* ─── Buttons ─── */
+  .btn-primary {
+    @apply inline-flex items-center bg-accent text-white font-heading font-semibold px-5 py-2.5 rounded-xl
+           hover:bg-accent-dim transition-all duration-200 text-sm
+           shadow-accent-glow hover:shadow-none active:scale-[0.97];
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center text-text-secondary hover:text-text-primary hover:bg-bg-hover
+           px-3 py-2 rounded-xl transition-all duration-200 text-sm font-body;
+  }
+
+  /* ─── Inputs ─── */
+  .input-field {
+    @apply w-full bg-bg-base border border-border rounded-xl px-4 py-2.5
+           text-text-primary placeholder-text-muted text-sm
+           focus:outline-none focus:border-accent/50 focus:shadow-input-focus
+           transition-all duration-200;
+  }
+
+  .label {
+    @apply block text-xs font-body font-medium text-text-secondary mb-1.5 uppercase tracking-wide;
+  }
+
+  /* ─── Navigation ─── */
+  .nav-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-body font-medium
+           transition-all duration-200 cursor-pointer select-none;
+  }
+
+  .nav-item-inactive {
+    @apply text-text-secondary hover:text-text-primary hover:bg-bg-hover;
+  }
+
+  .nav-item-active {
+    @apply text-accent bg-accent-glow font-semibold;
+    box-shadow: inset 3px 0 0 #10B981;
+  }
+
+  /* ─── Table ─── */
+  .table-header {
+    @apply px-5 py-4 text-left text-[11px] font-heading font-semibold text-text-muted uppercase tracking-[0.08em];
+  }
+
+  /* ─── Ambient Background ─── */
+  .ambient-glow {
+    position: fixed;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .ambient-glow::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    right: -5%;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(16,185,129,0.04) 0%, transparent 70%);
+  }
+
+  .ambient-glow::after {
+    content: '';
+    position: absolute;
+    bottom: 10%;
+    left: -10%;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(59,130,246,0.02) 0%, transparent 60%);
+  }
+}
