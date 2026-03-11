@@ -13,11 +13,11 @@ export default {
           elevated: 'var(--bg-elevated)',
         },
         accent: {
-          DEFAULT: '#10B981',
-          dim: '#059669',
-          muted: '#065F46',
-          glow: 'rgba(16,185,129,0.15)',
-          soft: 'rgba(16,185,129,0.08)',
+          DEFAULT: '#FF7F6E',
+          dim: '#E5685A',
+          muted: '#8B3D33',
+          glow: 'rgba(255,127,110,0.15)',
+          soft: 'rgba(255,127,110,0.08)',
         },
         text: {
           primary: 'var(--text-primary)',
@@ -39,10 +39,10 @@ export default {
       boxShadow: {
         card: '0 1px 3px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.03)',
         'card-hover': '0 4px 16px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05)',
-        'accent-glow': '0 0 20px rgba(16,185,129,0.2)',
-        'accent-glow-lg': '0 0 40px rgba(16,185,129,0.15), 0 0 80px rgba(16,185,129,0.05)',
+        'accent-glow': '0 0 20px rgba(255,127,110,0.2)',
+        'accent-glow-lg': '0 0 40px rgba(255,127,110,0.15), 0 0 80px rgba(255,127,110,0.05)',
         modal: '0 25px 60px rgba(0,0,0,0.7), 0 0 1px rgba(255,255,255,0.05)',
-        'input-focus': '0 0 0 3px rgba(16,185,129,0.12)',
+        'input-focus': '0 0 0 3px rgba(255,127,110,0.12)',
       },
       animation: {
         'fade-in': 'fadeIn 0.3s ease-out',

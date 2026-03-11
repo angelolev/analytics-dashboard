@@ -24,7 +24,7 @@ export default function SourcesChart({ data }: Props) {
                 fontSize: '13px',
               }}
             />
-            <Bar dataKey="visitas" fill="#10B981" radius={[0, 4, 4, 0]} />
+            <Bar dataKey="visitas" fill="#FF7F6E" radius={[0, 4, 4, 0]} />
           </BarChart>
         </ResponsiveContainer>
       </div>

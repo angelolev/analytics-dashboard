@@ -10,7 +10,7 @@ interface Props {
   children?: ReactNode
 }
 
-export default function BarChartCard({ title, data, dataKey, xKey, color = '#10B981', children }: Props) {
+export default function BarChartCard({ title, data, dataKey, xKey, color = '#FF7F6E', children }: Props) {
   return (
     <div className="card p-5 animate-slide-up">
       <div className="flex items-center justify-between mb-4">

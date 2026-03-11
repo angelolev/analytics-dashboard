@@ -6,18 +6,18 @@
 
 /* ─── Dark (default) ─── */
 :root {
-  --bg-base: #0B0F1A;
-  --bg-card: #131825;
-  --bg-sidebar: #0E1220;
-  --bg-hover: #1A2035;
-  --bg-elevated: #1E2540;
-  --text-primary: #ECEDF0;
-  --text-secondary: #9198A5;
-  --text-muted: #525866;
-  --border: #1E2540;
-  --border-bright: #2A3350;
-  --chart-grid: #1E2540;
-  --chart-text: #525866;
+  --bg-base: #12100F;
+  --bg-card: #1B1715;
+  --bg-sidebar: #15100F;
+  --bg-hover: #261D1A;
+  --bg-elevated: #2E2320;
+  --text-primary: #F0ECEB;
+  --text-secondary: #A5988F;
+  --text-muted: #665850;
+  --border: #2E2320;
+  --border-bright: #3E302B;
+  --chart-grid: #2E2320;
+  --chart-text: #665850;
 }
 
 /* ─── Light ─── */
@@ -71,8 +71,8 @@
   }
 
   ::selection {
-    background: rgba(16, 185, 129, 0.25);
-    color: #10B981;
+    background: rgba(255, 127, 110, 0.25);
+    color: #FF7F6E;
   }
 }
 
@@ -127,7 +127,7 @@
 
   .nav-item-active {
     @apply text-accent bg-accent-glow font-semibold;
-    box-shadow: inset 3px 0 0 #10B981;
+    box-shadow: inset 3px 0 0 #FF7F6E;
   }
 
   /* ─── Table ─── */
@@ -150,7 +150,7 @@
     width: 500px;
     height: 500px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(16,185,129,0.04) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(255,127,110,0.04) 0%, transparent 70%);
   }
 
   .ambient-glow::after {
@@ -161,6 +161,6 @@
     width: 600px;
     height: 600px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(59,130,246,0.02) 0%, transparent 60%);
+    background: radial-gradient(circle, rgba(255,160,140,0.02) 0%, transparent 60%);
   }
 }
